@@ -1,0 +1,24 @@
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:radial-gradient(ellipse at 50% 0%,#3B2F70 0%,#1B1634 55%,#100C22 100%);color:#F1ECFA;font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;overflow:auto}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 20%,#fff,transparent),radial-gradient(1px 1px at 30% 70%,#fff,transparent),radial-gradient(1.5px 1.5px at 55% 35%,#cfc0ff,transparent),radial-gradient(1px 1px at 78% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 90% 62%,#fff,transparent),radial-gradient(1px 1px at 42% 88%,#cfc0ff,transparent),radial-gradient(1px 1px at 66% 80%,#fff,transparent);animation:tw 4s ease-in-out infinite}
+.s2{background-position:60px 40px;animation-duration:6s;opacity:.6}
+@keyframes tw{50%{opacity:.35}}
+main{position:relative;max-width:640px;margin:0 auto;padding:44px 22px 50px;text-align:center}
+.planet{position:relative;width:120px;height:120px;margin:0 auto 14px}
+.orb{position:absolute;inset:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#EADFFF,#8970C5 55%,#3B2F70);box-shadow:0 0 50px #8970C5aa}
+.ring{position:absolute;inset:6px;border:2px solid #C9B6F0aa;border-radius:50%;transform:rotateX(70deg) rotate(-15deg);animation:spin 9s linear infinite}
+.r2{inset:-6px;border-color:#C9B6F055;animation-duration:15s;animation-direction:reverse}
+@keyframes spin{to{transform:rotateX(70deg) rotate(345deg)}}
+.tag{letter-spacing:.28em;font-size:11px;color:#C9B6F0}
+h1{font-size:40px;margin:6px 0 2px;letter-spacing:-.5px}
+.blockedsite{color:#A59FB3;font-size:14px;margin:0 0 18px}
+.time{font:700 64px/1 ui-monospace,Menlo,Consolas,monospace;text-shadow:0 0 30px #8970C5}.cap{color:#A59FB3;font-size:13px;margin-bottom:20px}
+.cards{display:grid;gap:12px;margin-bottom:18px}
+.card{background:#ffffff12;border:1px solid #C9B6F044;border-radius:18px;padding:16px 18px;backdrop-filter:blur(6px)}
+.k{font-size:11px;letter-spacing:.2em;color:#C9B6F0;margin-bottom:4px}.v{font-size:20px;font-weight:600}.v.big{font-size:26px}
+.quote{font-style:italic;color:#D9CFF3;min-height:48px;margin:16px 0}
+.actions{display:flex;flex-direction:column;align-items:center;gap:8px}
+button{font:inherit;cursor:pointer;border:0}
+.primary{background:#8970C5;color:#fff;font-weight:600;padding:13px 26px;border-radius:14px;box-shadow:0 0 30px #8970C566}.primary:hover{background:#9a82d3}
+.link{background:none;color:#A59FB3;text-decoration:underline;font-size:13px}.link.danger{color:#F2A6B0}
+.link:disabled{text-decoration:none;opacity:.7;cursor:default}

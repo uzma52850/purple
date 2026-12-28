@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head><body>
+<h1>Orbit Focus Shield</h1>
+<p class="sub">Block distracting sites while you focus.</p>
+<div id="live" hidden><div class="big" id="left">--:--</div><div class="sub">Focus session running</div><button id="end" class="ghost">End session early</button></div>
+<div id="setup">
+  <label>Your goal<input id="goal" maxlength="90" placeholder="e.g. Finish chapter 5 and score 90%"></label>
+  <label>Competition or exam<input id="comp" maxlength="60" placeholder="e.g. Board exam"></label>
+  <label>Date<input id="date" type="date"></label>
+  <div class="lbl">Sites to block</div>
+  <div id="chips"></div>
+  <div class="row"><input id="custom" placeholder="add a site, e.g. example.com"><button id="add">Add</button></div>
+  <button id="save" class="main">Save settings</button>
+  <div id="msg" class="msg"></div>
+  <hr>
+  <label>Start a session now (minutes)<input id="mins" type="number" min="1" max="600" value="25"></label>
+  <button id="start" class="main alt">Start focus</button>
+  <p class="sub">Or just press play on the Orbit Desk timer.</p>
+</div>
+<script src="popup.js"></script></body></html>
